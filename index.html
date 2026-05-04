@@ -1,0 +1,851 @@
+<DOCTYPE html>
+    <html>
+        <head>
+          <title>
+            Youtube
+          </title>
+          
+             
+
+
+ <style>
+
+        
+            
+            .pic-image {
+                width: 100%;
+                margin-bottom: 12px;
+                object-fit: cover;
+            }
+            .search-bar {
+                margin-bottom: 8px;
+                display: block;
+                width: 100%;
+                max-width: 500px;
+                min-width: none;
+                margin-top: 18px;
+                height: 34px;
+                border-width: 1px;
+                border-style: solid;
+                border-radius: 2px;
+                
+            }
+                
+                
+                
+            
+                .search-bar:hover {
+                box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.5);
+            }
+
+            .search-bar::placeholder {
+                font-family: arial;
+                font-size: 18px;
+            }
+
+
+            
+            .main-paragraph {
+                font-family: arial, 'Times New Roman', Times, serif;
+                font-weight: bold;
+                font-size: 15px;
+                margin-top: 0px;
+                
+               
+                
+            }
+            .author-name {
+                font-family: arial, 'Times New Roman', Times, serif;
+                font-size: 12px;
+                color: rgb(95, 90, 90)
+                
+            }
+            .statistics-data {
+                font-family: arial, 'Times New Roman', Times, serif;
+                font-size: 12px;
+                color: rgb(97, 92, 92)
+                
+            }
+            .wholebody-div {
+                width: 100%;
+            }
+            .pro-pic {
+               width: 100px; 
+                
+            }
+            .all-paragraphs {
+              
+                
+            }
+            .profile-picc {
+                border-radius: 200px;
+                margin-top: 0px;
+
+            }
+
+            .image-one-grid {
+                display: grid;
+                grid-template-columns: 100px 1fr;
+            }
+
+
+
+
+
+
+
+
+
+            .picture-two {
+                width: 100%;
+                margin-bottom: 12px;
+                object-fit: cover;
+            
+            }
+            .profile-two {
+                border-radius: 200px;
+                margin-top: 0px;
+            }
+            .main-sentence-two {
+                font-family: arial, 'Times New Roman', Times, serif;
+                font-size: 15px;
+                font-weight: bold;
+               
+                margin-top: 0px;
+            }
+            .author-two {
+                font-size: 12px;
+                color: rgb(95, 90, 90);
+                font-family: arial, 'Times New Roman', Times, serif;
+            }
+            .statistics-two {
+                font-size: 12px;
+                color: rgb(95, 90, 90);
+                font-family: arial, 'Times New Roman', Times, serif;
+
+            }
+            .video-two-info {
+                display: grid;
+                grid-template-columns: 100px 1fr;
+            }
+            .wholebody-div-two {
+              width: 100%;  
+            }
+
+
+
+
+
+
+
+
+        .page-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 10px;
+            row-gap: 36px;
+            margin-top: 18px;
+            margin-left: 70px;
+            width: 100%
+        }
+
+        @media (max-width: 700px) {
+            .page-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+
+
+        @media (min-width: 700px) and (max-width: 999px) {
+            .page-grid {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+
+        @media (min-width: 999px) {
+            .page-grid {
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+        }
+    
+        body {
+            padding-left: 85px;
+            padding-bottom: 1000px;
+            margin-top: 76px;
+            background-color: rgb(233, 231, 231);
+            
+        }
+           
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    .menu {
+        height: 30px;
+        flex: 100px;
+        margin-top: 10px;
+        margin-right: 20px;
+        
+    }
+    .youtube-logo {
+        height: 30px;
+        flex: 200;
+        margin-top: 10px;
+        margin-right: 300px;
+    }
+
+    .youtube-logo-div {
+        width: 145px;
+        height: 40px;
+    }
+
+
+
+    .left-bar {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: left;
+        width: 300px;
+        cursor: pointer;
+        
+    }
+
+
+
+
+
+
+   
+    .search-tab {
+    height: 30px;
+    flex: 100;
+    cursor: pointer;
+    }
+
+    .search-tab-button {
+        margin-top: 9px;
+        padding-bottom: 1px;
+        margin-left: -1px;
+        border-width: 1px;
+        border-style: solid;
+    }
+    .search-relative {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+       
+    }
+    .tooltip-search {
+        position: absolute;
+        
+        padding: 4px;
+        bottom: -25;
+        right: 0;
+        left: 0;
+        font-family: arial, 'Times New Roman', Times, serif;
+        opacity: 0;
+        pointer-events: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .search-relative:hover .tooltip-search {
+        opacity: 1;
+        color: rgb(61, 60, 60);
+    }
+
+    .voice-tab {
+     width: 30px;  
+    height: 26px;
+    padding-right: 5px;
+    padding-left: -2px;
+    }
+
+    .voice-tab-button {
+        margin-top: 10px;
+        margin-left: 14px;
+        border-radius: 50px;
+        width: 36px;
+        border: none;
+        border-color: rgb(182, 181, 181);
+        height: 30px;
+    }
+    .voice-relative {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .voice-absolute {
+        position: absolute;
+        bottom: -25;
+        left: 0;
+        right: 0;
+        white-space: nowrap;
+        
+        padding: 4px;
+        border-radius: 2px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+    }
+    .voice-relative:hover .voice-absolute {
+        opacity: 1;
+        color: rgb(99, 97, 97);
+    }
+
+    .middle-bar {
+        display: flex;
+        flex-direction: row;
+        flex: 1;
+        align-items: center;
+        justify-content: left;
+        min-width: 60px;
+        margin-left: 30px;
+        width: 0; 
+    }
+
+
+     
+    
+    .upload-battery {
+        height: 30px;
+        flex: 90px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    .upload-div {
+        height: 32px;
+        width: 32px;
+    }
+    .upload-relative {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .upload-absolute {
+        position: absolute;
+        right: 0;
+        left: 0;
+        bottom: -20;
+        white-space: nowrap;
+        color: rgb(110, 109, 109);
+        opacity: 0;
+        
+    }
+    .upload-relative:hover .upload-absolute {
+        opacity: 1;
+    }
+    
+   
+
+    .notifications-three {
+        height: 30px;
+        flex: 90px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    .notifications-div {
+        height: 32px;
+        width: 32px; 
+    }
+    .notifications-relative {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .tooltip-notifications {
+        position: absolute;
+        right: 0;
+        left: 0;
+        bottom: -20;
+        white-space: nowrap;
+        color: rgb(110, 109, 109);
+        opacity: 0;
+        
+    }
+    .notifications-relative:hover .tooltip-notifications {
+        opacity: 1;
+    }
+    .three {
+        position: absolute;
+        top: 8;
+        right: 3;
+        background-color: rgb(185, 11, 11);
+        color: black;
+        padding: 2px 6px;
+        border-radius: 16px;
+        font-size: 12px;
+    }
+
+
+    .super-div-profile {
+        height: 30px;
+        flex: 90px;
+        border-radius: 15px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+    .channel-profile-div {
+        height: 32px;
+        width: 32px;
+    }
+
+    
+    
+    
+    .right-bar {
+        display: flex;
+        flex-direction: row;
+        width: 340px;
+        align-items: center;
+        justify-content: space-around;
+        flex-shrink: 0;
+        margin-left: 30px;
+
+    }
+    
+
+
+
+    .left-middle-right-bar {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        position: fixed;
+        background-color: white;
+        right: 0;
+        left: 0;
+        top: 0;
+        height: 50px;
+        border-bottom-width: 1px;
+        border-bottom-color: black;
+        border-bottom-style: solid;
+        z-index: 100;
+        margin-left: 20px;
+    }
+
+
+    .sidebar {
+        position: fixed;
+        top: 50px;
+        bottom: 0;
+        left: 0;
+        width: 80px;
+        background-color: white;
+        margin-left: 17px;
+        border-right-width: 1px;
+        border-right-color: black;
+        border-right-style: solid;
+        
+        
+      
+    }
+    
+    .sidebar-links {
+        margin-bottom: 5px;
+        height: 90px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+       
+    }
+
+    .sidebar-links img {
+        height: 30px;
+        
+    }
+    .sidebar-links div {
+        font-family: arial, 'Times New Roman', Times, serif;
+        font-size: 12px;
+
+    }
+    .sidebar-links:hover {
+        background-color: rgb(230, 225, 225);
+    }
+
+    
+   
+
+
+        </style>
+    
+        </head>
+
+       
+
+ 
+ 
+      
+
+
+
+
+<body>
+
+
+
+    <div class="left-middle-right-bar">
+   
+    <div class="left-bar">
+        <div>
+            <img class="menu" src="Search bar-pics.html/hamburger-menu.svg">
+        </div>
+
+        <div class="youtube-logo-div">
+            <img class="youtube-logo" src="Search bar-pics.html/youtube-logo.svg">
+        </div>
+
+    </div>
+
+
+
+    <div class="middle-bar">
+
+        <div>
+            <input class="search-bar" type="text" placeholder="search">
+
+        </div>
+
+
+        <div>
+            <button class="search-tab-button ">
+                <div class="search-relative">
+                    <img class="search-tab" src="Search bar-pics.html/search.svg">
+                    <div class="tooltip-search">search</div>
+                </div>
+                </button>
+        </div>
+            
+        
+        
+        
+        <div>
+            <button class="voice-tab-button">
+                <div class="voice-relative">
+                    <img class="voice-tab" src="Search bar-pics.html/voice-search-icon.svg">  
+                    <div class="voice-absolute">search with your voice</div>
+                </div>
+            </button>
+        </div>   
+        
+
+    </div>
+
+
+
+
+    <div class="right-bar">
+        <div class="upload-div">
+           <div class="upload-relative"> 
+                <img class="upload-battery" src="Search bar-pics.html/upload.svg">
+                <div class="upload-absolute">upload here</div>
+           </div>
+        </div>
+        
+        
+        <div class="notifications-div">
+            <div class="notifications-relative"> 
+                <img class="notifications-three" src="Search bar-pics.html/notifications.svg">
+                <div class="tooltip-notifications">notifications</div>
+                <div class="three">3</div>
+            </div>
+        </div>
+
+        
+        <div class="channel-profile-div">
+            <div>
+                <img class="super-div-profile" src="Search bar-pics.html/channel-profile.jpeg">
+            </div>
+        </div>
+    </div>
+
+</div>       
+ 
+
+
+<div class="sidebar">
+    <div class="sidebar-links">
+        <img src="left-bar tabs/home.svg">
+        <div>
+            home
+        </div>
+    </div>
+
+    <div class="sidebar-links">
+         <img src="left-bar tabs/explore.svg">
+         <div>
+            explore
+         </div>
+    </div>
+
+    <div class="sidebar-links">
+         <img src="left-bar tabs/subscriptions.svg">
+         <div>
+            subscriptions
+         </div>
+    </div>
+
+    <div class="sidebar-links">
+         <img src="left-bar tabs/originals.svg">
+         <div>
+            originals
+         </div>
+    </div>
+
+    <div class="sidebar-links">
+         <img src="left-bar tabs/youtube-music.svg">
+         <div>
+            Youtube
+         </div>
+    </div>
+
+    <div class="sidebar-links">
+         <img src="left-bar tabs/library.svg">
+         <div>
+            library
+         </div>
+    </div>
+</div>
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="page-grid">
+
+
+                
+                    
+    <div class="wholebody-div">
+    
+        
+        
+        <img class="pic-image" src="Pictures.html/Picture-1.webp">
+
+
+        <div class="image-one-grid">
+            <div class="pro-pic">
+                <img class="profile-picc" src="profiles.html/profile-1.jpeg">
+            </div>
+
+                <div class="all-paragraphs">
+                    <p class="main-paragraph">
+                        Talking Tech and AI with Google CEO Sundar Pichai!
+                    </p>
+
+                    <p class="author-name">
+                         Marques Browniee
+                    </p>
+
+                    <p class="statistics-data">
+                        3.4M views . 6 months ago
+                    </p>
+                </div>
+        </div>       
+
+    </div>
+
+
+
+        <div class="wholebody-div-two">
+            <img class="picture-two" src="Pictures.html/picture-2.webp">
+                <div class="video-two-info">
+                    <div>
+                        <img class="profile-two" src="profiles.html/profile-2.jpeg">
+                    </div>
+            
+                    <div>   
+                        <p class="main-sentence-two">
+                        Try Not To laugh Challenge #9
+                        </p>
+                        <p class="author-two">
+                            Markiplier
+                        </p>
+                        <P class="statistics-two">
+                            19M views &#183; 4 years ago
+                        </P>
+                    </div>
+                </div>
+           
+           
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <div class="wholebody-div">
+    
+        
+        
+        <img class="pic-image" src="Pictures.html/Picture-1.webp">
+
+
+        <div class="image-one-grid">
+            <div class="pro-pic">
+                <img class="profile-picc" src="profiles.html/profile-1.jpeg">
+            </div>
+
+                <div class="all-paragraphs">
+                    <p class="main-paragraph">
+                        Talking Tech and AI with Google CEO Sundar Pichai!
+                    </p>
+
+                    <p class="author-name">
+                         Marques Browniee
+                    </p>
+
+                    <p class="statistics-data">
+                        3.4M views . 6 months ago
+                    </p>
+                </div>
+        </div>       
+
+    </div>
+
+
+
+        <div class="wholebody-div-two">
+            <img class="picture-two" src="Pictures.html/picture-2.webp">
+                <div class="video-two-info">
+                    <div>
+                        <img class="profile-two" src="profiles.html/profile-2.jpeg">
+                    </div>
+            
+                    <div>   
+                        <p class="main-sentence-two">
+                        Try Not To laugh Challenge #9
+                        </p>
+                        <p class="author-two">
+                            Markiplier
+                        </p>
+                        <P class="statistics-two">
+                            19M views &#183; 4 years ago
+                        </P>
+                    </div>
+                </div>
+           
+           
+        </div>
+
+<div class="wholebody-div">
+    
+        
+        
+        <img class="pic-image" src="Pictures.html/Picture-1.webp">
+
+
+        <div class="image-one-grid">
+            <div class="pro-pic">
+                <img class="profile-picc" src="profiles.html/profile-1.jpeg">
+            </div>
+
+                <div class="all-paragraphs">
+                    <p class="main-paragraph">
+                        Talking Tech and AI with Google CEO Sundar Pichai!
+                    </p>
+
+                    <p class="author-name">
+                         Marques Browniee
+                    </p>
+
+                    <p class="statistics-data">
+                        3.4M views . 6 months ago
+                    </p>
+                </div>
+        </div>       
+
+    </div>
+
+
+
+        <div class="wholebody-div-two">
+            <img class="picture-two" src="Pictures.html/picture-2.webp">
+                <div class="video-two-info">
+                    <div>
+                        <img class="profile-two" src="profiles.html/profile-2.jpeg">
+                    </div>
+            
+                    <div>   
+                        <p class="main-sentence-two">
+                        Try Not To laugh Challenge #9
+                        </p>
+                        <p class="author-two">
+                            Markiplier
+                        </p>
+                        <P class="statistics-two">
+                            19M views &#183; 4 years ago
+                        </P>
+                    </div>
+                </div>
+           
+           
+        </div>
+
+
+
+</div>
+
+</body>
+
+
+       
+    
+</html>
